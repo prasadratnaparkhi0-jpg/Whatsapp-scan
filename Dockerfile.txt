@@ -3,4 +3,4 @@ WORKDIR /app
 COPY package.json ./
 RUN npm install --omit=dev
 COPY parser.js bridge.js ./
-CMD ["node", "bridge.js"]
+CMD ["npm", "start"]
